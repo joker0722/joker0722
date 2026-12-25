@@ -1,90 +1,115 @@
-<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arquitetura Web e Back-end">
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pedro Henrique Gomes — Engenharia de Software Full-Stack e Back-end">
   <defs>
-    <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#CBD5E1" />
+    <clipPath id="banner-light-clip">
+      <rect width="1200" height="300" rx="16" />
+    </clipPath>
+    <pattern id="banner-light-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#CBD5E1" fill-opacity="0.7" />
     </pattern>
-    <linearGradient id="bg-light" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+    <linearGradient id="banner-light-bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="50%" stop-color="#F8FAFC" />
-      <stop offset="100%" stop-color="#F1F5F9" />
+      <stop offset="55%" stop-color="#FAFCFF" />
+      <stop offset="100%" stop-color="#F5F8FC" />
     </linearGradient>
-    <linearGradient id="flow-line-light" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#94A3B8" />
-      <stop offset="50%" stop-color="#059669" />
-      <stop offset="100%" stop-color="#0284C7" />
-    </linearGradient>
-    <radialGradient id="glow-light" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    <radialGradient id="banner-light-ambient" cx="14%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0" />
     </radialGradient>
+    <linearGradient id="banner-light-accent-line" x1="48" y1="0" x2="148" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.45" />
+    </linearGradient>
   </defs>
 
-  <!-- Canvas -->
-  <rect width="1200" height="240" rx="14" fill="url(#bg-light)" />
-  <rect width="1200" height="240" rx="14" fill="url(#dots-light)" />
-  <ellipse cx="600" cy="120" rx="420" ry="110" fill="url(#glow-light)" />
-  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="13.25" stroke="#E2E8F0" stroke-width="1.5" />
+  <g clip-path="url(#banner-light-clip)">
+    <!-- Background canvas -->
+    <rect width="1200" height="300" fill="url(#banner-light-bg)" />
+    <rect width="1200" height="300" fill="url(#banner-light-dots)" />
+    <rect width="1200" height="300" fill="url(#banner-light-ambient)" />
 
-  <!-- Top subtle metadata bar -->
-  <text x="40" y="34" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.2">ARQUITETURA DE SISTEMAS // WEB &amp; BACK-END</text>
-  <g transform="translate(1062, 24)">
-    <circle cx="0" cy="6" r="3.5" fill="#059669" />
-    <text x="12" y="10" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">STATUS: 200 OK</text>
+    <!-- Subtle architectural top-left accent line -->
+    <rect x="48" y="0" width="100" height="3" rx="1.5" fill="url(#banner-light-accent-line)" />
+
+    <!-- Left column: Identity & Positioning (x=48..760) -->
+    <!-- PG Geometric Monogram Badge (44x44) -->
+    <g transform="translate(48, 40)">
+      <rect width="44" height="44" rx="11" fill="#0F172A" stroke="#1E293B" stroke-width="1.25" />
+      <g transform="translate(4, 4) scale(0.5625)">
+        <!-- P double stroke -->
+        <path d="M 11 49 V 15 H 22.5 A 10.5 10.5 0 0 1 22.5 36 H 11" stroke="#F8FAFC" stroke-width="6.4" stroke-linecap="square" stroke-linejoin="miter" fill="none" />
+        <path d="M 11 49 V 15 H 22.5 A 10.5 10.5 0 0 1 22.5 36 H 11" stroke="#0F172A" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter" fill="none" />
+        <!-- G double stroke -->
+        <path d="M 53.3 24.5 A 17 17 0 1 0 55 32 H 41" stroke="#F8FAFC" stroke-width="6.4" stroke-linecap="square" stroke-linejoin="miter" fill="none" />
+        <path d="M 53.3 24.5 A 17 17 0 1 0 55 32 H 41" stroke="#0F172A" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter" fill="none" />
+        <!-- P over G lower weave -->
+        <path d="M 15 36 H 22.5 A 10.5 10.5 0 0 0 27.75 34.59" stroke="#F8FAFC" stroke-width="6.4" stroke-linecap="butt" fill="none" />
+        <path d="M 14 36 H 22.5 A 10.5 10.5 0 0 0 28.4 34.1" stroke="#0F172A" stroke-width="2.6" stroke-linecap="butt" fill="none" />
+        <!-- Signature Emerald Dot -->
+        <circle cx="40" cy="34.5" r="5.1" fill="#10B981" stroke="#0F172A" stroke-width="1.2" />
+      </g>
+    </g>
+
+    <!-- Eyebrow aligned cleanly with PG badge -->
+    <text x="108" y="66" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">ENGENHARIA DE SOFTWARE // FULL-STACK &amp; BACK-END</text>
+
+    <!-- Primary Name -->
+    <text x="48" y="142" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Pedro Henrique Gomes</text>
+
+    <!-- Subtitle -->
+    <text x="48" y="178" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Sistemas Web · APIs Seguras · Arquitetura de Dados · IA Aplicada</text>
+
+    <!-- 3 Core Specialty Pills -->
+    <g transform="translate(48, 214)">
+      <!-- Pill 1 -->
+      <rect x="0" y="0" width="182" height="34" rx="8" fill="#F1F5F9" stroke="#DCE4EE" stroke-width="1.1" />
+      <circle cx="15" cy="17" r="3" fill="#059669" />
+      <text x="27" y="21.5" fill="#1E293B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">TypeScript &amp; Node.js</text>
+
+      <!-- Pill 2 -->
+      <rect x="194" y="0" width="158" height="34" rx="8" fill="#F1F5F9" stroke="#DCE4EE" stroke-width="1.1" />
+      <circle cx="209" cy="17" r="3" fill="#0284C7" />
+      <text x="221" y="21.5" fill="#1E293B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Next.js &amp; Fastify</text>
+
+      <!-- Pill 3 -->
+      <rect x="364" y="0" width="198" height="34" rx="8" fill="#F1F5F9" stroke="#DCE4EE" stroke-width="1.1" />
+      <circle cx="379" cy="17" r="3" fill="#059669" />
+      <text x="391" y="21.5" fill="#1E293B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">PostgreSQL &amp; Segurança</text>
+    </g>
+
+    <!-- Right column: Editorial Telemetry Card (x=800..1152) -->
+    <g>
+      <rect x="800" y="44" width="352" height="212" rx="12" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1.25" />
+      <!-- Card Header Band -->
+      <path d="M 812 44.625 H 1140 A 11.375 11.375 0 0 1 1151.375 56 V 84 H 800.625 V 56 A 11.375 11.375 0 0 1 812 44.625 Z" fill="#F8FAFC" />
+      <line x1="800.625" y1="84" x2="1151.375" y2="84" stroke="#DCE4EE" stroke-width="1" />
+
+      <text x="818" y="68" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.9">@joker0722 · STATUS</text>
+      <circle cx="1132" cy="64" r="6.5" fill="#059669" fill-opacity="0.16" />
+      <circle cx="1132" cy="64" r="3.25" fill="#059669" />
+
+      <!-- Row 1: FOCO -->
+      <text x="818" y="110" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.8">FOCO</text>
+      <text x="1134" y="110" text-anchor="end" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Web &amp; Back-end</text>
+      <line x1="818" y1="127" x2="1134" y2="127" stroke="#E2E8F0" stroke-width="1" />
+
+      <!-- Row 2: STACK CORE -->
+      <text x="818" y="153" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.8">STACK CORE</text>
+      <text x="1134" y="153" text-anchor="end" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">TS · Next · Prisma</text>
+      <line x1="818" y1="170" x2="1134" y2="170" stroke="#E2E8F0" stroke-width="1" />
+
+      <!-- Row 3: PROJETOS -->
+      <text x="818" y="196" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.8">PROJETOS</text>
+      <text x="1134" y="196" text-anchor="end" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">02 Públicos</text>
+      <line x1="818" y1="213" x2="1134" y2="213" stroke="#E2E8F0" stroke-width="1" />
+
+      <!-- Row 4: STATUS -->
+      <text x="818" y="239" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.8">STATUS</text>
+      <rect x="1032" y="222" width="102" height="24" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1" />
+      <circle cx="1046" cy="234" r="3.25" fill="#059669" />
+      <text x="1057" y="238" fill="#047857" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Disponível</text>
+    </g>
   </g>
 
-  <!-- Connection paths -->
-  <path d="M 228 122 H 316" stroke="url(#flow-line-light)" stroke-width="1.75" />
-  <path d="M 484 122 H 572" stroke="url(#flow-line-light)" stroke-width="1.75" />
-  <path d="M 756 122 C 804 122, 804 78, 864 78" stroke="#059669" stroke-width="1.5" opacity="0.85" fill="none" />
-  <path d="M 756 122 C 804 122, 804 166, 864 166" stroke="#0284C7" stroke-width="1.5" opacity="0.85" fill="none" />
-
-  <!-- Junction dots -->
-  <circle cx="228" cy="122" r="3.5" fill="#059669" />
-  <circle cx="316" cy="122" r="3.5" fill="#059669" />
-  <circle cx="484" cy="122" r="3.5" fill="#059669" />
-  <circle cx="572" cy="122" r="3.5" fill="#059669" />
-  <circle cx="756" cy="122" r="3.5" fill="#059669" />
-  <circle cx="864" cy="78" r="3.5" fill="#059669" />
-  <circle cx="864" cy="166" r="3.5" fill="#0284C7" />
-
-  <!-- Node 1: Client / HTTP -->
-  <g transform="translate(64, 84)">
-    <rect width="164" height="76" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
-    <text x="18" y="30" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.8">01 · CLIENTE</text>
-    <text x="18" y="52" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600">Web &amp; PWA</text>
-  </g>
-
-  <!-- Node 2: Edge / Security -->
-  <g transform="translate(316, 84)">
-    <rect width="168" height="76" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
-    <text x="18" y="30" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.8">02 · EDGE &amp; AUTH</text>
-    <text x="18" y="52" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600">JWT · Rate Limit</text>
-  </g>
-
-  <!-- Node 3: Core API (Highlighted) -->
-  <g transform="translate(572, 76)">
-    <rect width="184" height="92" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="1.6" />
-    <text x="20" y="32" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8">03 · CORE BACK-END</text>
-    <text x="20" y="56" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">API &amp; Domínio</text>
-    <text x="20" y="75" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Node · TS · Zod</text>
-  </g>
-
-  <!-- Node 4A: Database -->
-  <g transform="translate(864, 46)">
-    <rect width="272" height="64" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
-    <rect x="0" y="16" width="3" height="32" rx="1.5" fill="#059669" />
-    <text x="18" y="27" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.8">04 · PERSISTÊNCIA</text>
-    <text x="18" y="48" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600">PostgreSQL · Prisma · Blob</text>
-  </g>
-
-  <!-- Node 4B: Integrations & AI -->
-  <g transform="translate(864, 134)">
-    <rect width="272" height="64" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
-    <rect x="0" y="16" width="3" height="32" rx="1.5" fill="#0284C7" />
-    <text x="18" y="27" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.8">05 · INTEGRAÇÕES</text>
-    <text x="18" y="48" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600">APIs REST · IA · Webhooks</text>
-  </g>
-
-  <!-- Bottom technical footer -->
-  <text x="40" y="216" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">ARQUITETURA LIMPA  ·  SEGURANÇA POR PADRÃO  ·  PRONTO PARA PRODUÇÃO</text>
+  <!-- Crisp outer border -->
+  <rect x="0.625" y="0.625" width="1198.75" height="298.75" rx="15.375" stroke="#DCE4EE" stroke-width="1.25" />
 </svg>

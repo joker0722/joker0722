@@ -1,0 +1,51 @@
+<svg width="1200" height="70" viewBox="0 0 1200 70" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arquitetura Limpa · Segurança por Padrão · Pronto para Produção — @joker0722">
+  <defs>
+    <clipPath id="footer-dark-clip">
+      <rect width="1200" height="70" rx="12" />
+    </clipPath>
+    <linearGradient id="footer-dark-bg" x1="0" y1="0" x2="1200" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="50%" stop-color="#11161F" />
+      <stop offset="100%" stop-color="#0B0F17" />
+    </linearGradient>
+    <linearGradient id="footer-dark-top-accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#footer-dark-clip)">
+    <!-- Canvas -->
+    <rect width="1200" height="70" fill="url(#footer-dark-bg)" />
+    <rect x="0" y="0" width="1200" height="1.5" fill="url(#footer-dark-top-accent)" />
+
+    <!-- Mini PG Monogram Badge (32x32) -->
+    <g transform="translate(24, 19)">
+      <rect width="32" height="32" rx="8" fill="#0B0F17" stroke="#253247" stroke-width="1.1" />
+      <g transform="translate(3, 3) scale(0.40625)">
+        <path d="M 11 49 V 15 H 22.5 A 10.5 10.5 0 0 1 22.5 36 H 11" stroke="#F8FAFC" stroke-width="6.8" stroke-linecap="square" stroke-linejoin="miter" fill="none" />
+        <path d="M 11 49 V 15 H 22.5 A 10.5 10.5 0 0 1 22.5 36 H 11" stroke="#0B0F17" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter" fill="none" />
+        <path d="M 53.3 24.5 A 17 17 0 1 0 55 32 H 41" stroke="#F8FAFC" stroke-width="6.8" stroke-linecap="square" stroke-linejoin="miter" fill="none" />
+        <path d="M 53.3 24.5 A 17 17 0 1 0 55 32 H 41" stroke="#0B0F17" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter" fill="none" />
+        <path d="M 15 36 H 22.5 A 10.5 10.5 0 0 0 27.75 34.59" stroke="#F8FAFC" stroke-width="6.8" stroke-linecap="butt" fill="none" />
+        <path d="M 14 36 H 22.5 A 10.5 10.5 0 0 0 28.4 34.1" stroke="#0B0F17" stroke-width="2.4" stroke-linecap="butt" fill="none" />
+        <circle cx="40" cy="34.5" r="5.6" fill="#10B981" stroke="#0B0F17" stroke-width="1.2" />
+      </g>
+    </g>
+
+    <!-- Subtle Vertical Separator -->
+    <line x1="72" y1="23" x2="72" y2="47" stroke="#222C3C" stroke-width="1" />
+
+    <!-- Centered Engineering Manifesto -->
+    <text x="600" y="39" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="1.4">ARQUITETURA LIMPA  ·  SEGURANÇA POR PADRÃO  ·  PRONTO PARA PRODUÇÃO</text>
+
+    <!-- Right Handle Pill -->
+    <rect x="1064" y="22" width="112" height="26" rx="13" fill="#161E2B" stroke="#253145" stroke-width="1" />
+    <circle cx="1079" cy="35" r="3" fill="#10B981" />
+    <text x="1090" y="38.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">@joker0722</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.625" y="0.625" width="1198.75" height="68.75" rx="11.375" stroke="#222C3C" stroke-width="1.25" />
+</svg>

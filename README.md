@@ -1,70 +1,102 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Arquitetura Web e Back-end" src="./assets/banner-dark.svg" width="100%" />
+  <img alt="Pedro Henrique Gomes — Engenharia de Software Full-Stack e Back-end" src="./assets/banner-dark.svg" width="100%" />
 </picture>
 
-# Pedro Henrique Gomes
-
-**Desenvolvedor Full-Stack · Foco em Desenvolvimento Web & Back-end**
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/pedro-henrique-gomes-da-silva-193b493b7" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/joker0722?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/Repositórios-181717?style=flat-square&logo=github&logoColor=white" alt="Repositórios no GitHub" />
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/pedro-henrique-gomes-da-silva-193b493b7" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=11161F" alt="LinkedIn" /></a>
+  <a href="https://github.com/joker0722?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-10B981?style=flat-square&logo=github&logoColor=white&labelColor=11161F" alt="Repositórios no GitHub" /></a>
+  <a href="https://wowsystems.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Demo%20Live-WOW%20Systems-E6192E?style=flat-square&logo=vercel&logoColor=white&labelColor=11161F" alt="WOW Systems em Produção" /></a>
+  <img src="https://img.shields.io/badge/Status-Aberto%20a%20Oportunidades-10B981?style=flat-square&labelColor=11161F" alt="Aberto a Oportunidades" />
 </p>
 
-> Aberto a **vagas** (Full-Stack / Back-end), **projetos freelancer** e **contribuições open-source**.
+> Aberto a **vagas Full-Stack / Back-end**, **projetos freelancer** (sistemas web, APIs, PDV/automação e integrações com IA) e **contribuições open-source**.
 
 ---
 
 ### Sobre
 
-Desenvolvedor focado na engenharia por trás de aplicações web completas — **arquitetura back-end, APIs, modelagem de dados, autenticação segura, regras de negócio e integrações**.
+Desenvolvedor focado na engenharia por trás de aplicações web e sistemas operacionais completos — **arquitetura back-end, APIs seguras, modelagem de dados multi-tenant, autenticação em camadas, tempo real e integrações com IA**.
 
-Trabalho principalmente com **TypeScript, Node.js, Next.js e PostgreSQL (Prisma)**, entregando sistemas web prontos para produção com foco em confiabilidade, segurança em camadas e código sustentável.
-
----
-
-### Projeto em Destaque
-
-#### [`wow-systems`](https://github.com/joker0722/wow-systems) — CRM de Prospecção Ativa, Vendas & IA
-Aplicação web completa construída com arquitetura full-stack moderna e foco forte em back-end, segurança e operação comercial real.
-
-- **Back-end & Dados:** APIs e regras de domínio em TypeScript com Next.js 15 (App Router), Prisma ORM, PostgreSQL, validação de contratos com `Zod` e trava atômica para evitar *race conditions*.
-- **Segurança em Camadas:** Sessão em cookie `HttpOnly` JWT verificada no Edge Middleware e no banco, senhas com `bcrypt` + índice `HMAC-SHA256`, credenciais criptografadas com `AES-256-GCM`, rate limit progressivo por IP e proteção contra IDOR e CSV Injection.
-- **Integrações & IA:** Integração com **Google Gemini** (prospecção e copiloto comercial) e API oficial do IBGE com cache (27 estados e 5.571 municípios).
-- **Infra & Qualidade:** Upload privado em Vercel Blob com validação de *magic bytes*, isolamento de permissões por perfil e suíte automatizada de testes de segurança e E2E.
+Trabalho no dia a dia com **TypeScript, Node.js, Next.js, Fastify, Electron e PostgreSQL (Prisma)**, construindo produtos prontos para operação real com atenção rigorosa a segurança defensiva, experiência limpa e código sustentável.
 
 ---
 
-### Stack & Arquitetura
+### Projetos em Destaque
+
+<p align="center">
+  <a href="https://github.com/joker0722/wow-systems">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-wow-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-wow-light.svg" />
+      <img alt="WOW Systems — CRM de Prospecção Ativa, WhatsApp e IA" src="./assets/project-wow-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/joker0722/food-saas-restaurante">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-food-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-food-light.svg" />
+      <img alt="Food SaaS — Gestão Omnichannel para Restaurantes" src="./assets/project-food-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
+
+#### [`wow-systems`](https://github.com/joker0722/wow-systems) · CRM Multi-marca de Prospecção Ativa, WhatsApp & IA · [`wowsystems.vercel.app ↗`](https://wowsystems.vercel.app)
+- **Back-end, Multi-marca & Concorrência:** Next.js 15 (App Router), Prisma ORM, PostgreSQL, validação com `Zod`, isolamento entre marcas (**WOW Systems & Vendra**), funil Kanban, catálogo de ofertas, contratos e trava atômica para eliminar *race conditions*.
+- **Segurança em Camadas:** PIN de 6 dígitos (`bcrypt` + `HMAC-SHA256`), **WebAuthn / Passkeys** (biometria por dispositivo), JWT `HttpOnly` no Edge Middleware + DB, criptografia `AES-256-GCM`, rate limit progressivo por IP e proteção contra IDOR e *CSV Formula Injection*.
+- **IA, WhatsApp & Storage:** **Google Gemini** (prospecção e copiloto comercial), piloto **Meta WhatsApp Cloud API**, API oficial do IBGE (**27 estados / 5.571 municípios**), comprovantes em **Vercel Blob Privado** validados por *magic bytes* e app instalável (**PWA**).
+
+#### [`food-saas-restaurante`](https://github.com/joker0722/food-saas-restaurante) · Plataforma Omnichannel para Restaurantes *(Licença de estudo e testes locais)*
+- **Monorepo Multi-plataforma:** 4 workspaces TypeScript coordenados — `apps/web` (Next.js 15 + React 19), `apps/api` (Fastify 5 + Prisma + PostgreSQL), `apps/desktop` (PDV offline em Electron 35 + Vite) e `packages/shared`.
+- **Operação Ponta a Ponta:** cardápio digital via QR na mesa sem cadastro, pizza meio a meio, cashback, fila de cozinha (**KDS**) em tempo real via **SSE**, entregas com GPS, PDV desktop offline com impressão térmica **ESC/POS**, estoque e **DRE**.
+- **Hardening & Resiliência:** política *default-deny* em `/api/`, JWT com rotação de *refresh token*, **2FA (TOTP)** opcional, isolamento multi-loja server-side, backups diários criptografados em `AES-256-GCM` com verificação de integridade e suíte automatizada em **Vitest**.
+
+---
+
+### Arquitetura End-to-End
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
+  <img alt="Arquitetura End-to-End — Interfaces, Borda, Core Back-end, Dados e IA" src="./assets/architecture-dark.svg" width="100%" />
+</picture>
+
+---
+
+### Stack & Competências
 
 | Camada | Tecnologias |
 | :--- | :--- |
-| **Back-end & APIs** | `Node.js` · `TypeScript` · `Next.js (App Router / API Routes)` · `APIs REST` · `Zod` |
-| **Banco de Dados & Storage** | `PostgreSQL` · `Prisma ORM` · `SQL` · `Vercel Blob` |
-| **Segurança & Qualidade** | `JWT (Jose)` · `bcrypt` · `HMAC-SHA256` · `AES-256-GCM` · `Rate Limiting` · `Testes E2E` |
-| **Cloud, IA & Ferramentas** | `Vercel` · `Google Gemini API` · `Git` · `GitHub` |
-| **Web / Front-end** | `React` · `Tailwind CSS` · `PWA` |
+| **Back-end & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-11161F?style=flat-square&logo=nodedotjs&logoColor=339933) ![TypeScript](https://img.shields.io/badge/TypeScript-11161F?style=flat-square&logo=typescript&logoColor=3178C6) ![Fastify](https://img.shields.io/badge/Fastify-11161F?style=flat-square&logo=fastify&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-11161F?style=flat-square&logo=nextdotjs&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-11161F?style=flat-square&logo=zod&logoColor=3E67B1) |
+| **Dados & Storage** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-11161F?style=flat-square&logo=postgresql&logoColor=4169E1) ![Prisma](https://img.shields.io/badge/Prisma_ORM-11161F?style=flat-square&logo=prisma&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-11161F?style=flat-square&logo=docker&logoColor=2496ED) ![Vercel Blob](https://img.shields.io/badge/Vercel_Blob-11161F?style=flat-square&logo=vercel&logoColor=white) |
+| **Web & Desktop** | ![React](https://img.shields.io/badge/React-11161F?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-11161F?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Electron](https://img.shields.io/badge/Electron-11161F?style=flat-square&logo=electron&logoColor=47848F) ![Vite](https://img.shields.io/badge/Vite-11161F?style=flat-square&logo=vite&logoColor=646CFF) ![PWA](https://img.shields.io/badge/PWA-11161F?style=flat-square&logo=pwa&logoColor=10B981) |
+| **Segurança, IA & Qualidade** | ![WebAuthn](https://img.shields.io/badge/WebAuthn_%2F_2FA-11161F?style=flat-square&logo=letsencrypt&logoColor=10B981) ![JWT](https://img.shields.io/badge/JWT_%2B_AES--256-11161F?style=flat-square&logo=jsonwebtokens&logoColor=38BDF8) ![Google Gemini](https://img.shields.io/badge/Google_Gemini-11161F?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![Vitest](https://img.shields.io/badge/Vitest_%2F_E2E-11161F?style=flat-square&logo=vitest&logoColor=6E9F18) ![Git](https://img.shields.io/badge/Git_%26_GitHub-11161F?style=flat-square&logo=git&logoColor=F05032) |
 
 ---
 
 ### Princípios de Engenharia
 
-- **Back-end sólido primeiro:** Regras de negócio claras, integridade de dados e APIs previsíveis.
-- **Tipagem estrita e contratos validados:** TypeScript de ponta a ponta com validação rigorosa na entrada (`Zod`).
-- **Segurança por padrão:** Criptografia, proteção contra abuso, validação real de arquivos e isolamento de permissões desde o início.
-- **Foco em entrega real:** Código limpo, testável e pensado para rodar em produção sem complexidade desnecessária.
+| Pilar | Na Prática |
+| :--- | :--- |
+| **Back-end sólido primeiro** | Regras de negócio no servidor, integridade transacional, locks atômicos e APIs previsíveis. |
+| **Contratos estritos** | TypeScript de ponta a ponta com esquemas validados na entrada (`Zod`) e fronteiras claras entre camadas. |
+| **Segurança por padrão** | *Default-deny*, criptografia em repouso (`AES-256-GCM`), autenticação forte (`WebAuthn` / `2FA`), proteção anti-IDOR e rate limiting. |
+| **Entrega para produção** | Código testável, backups verificáveis e interfaces limpas pensadas para o uso real da equipe e do cliente. |
 
 ---
 
 ### Disponibilidade & Contato
 
-Buscando oportunidades como **Desenvolvedor Full-Stack / Back-end**, **projetos freelancer** (sistemas web, APIs, automações e integrações com IA) e **projetos open-source**.
+Interessado em **oportunidades Full-Stack / Back-end**, **projetos sob demanda** e **colaborações técnicas**.
 
 - **LinkedIn:** [linkedin.com/in/pedro-henrique-gomes-da-silva-193b493b7](https://www.linkedin.com/in/pedro-henrique-gomes-da-silva-193b493b7)
 - **GitHub:** [github.com/joker0722](https://github.com/joker0722)
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Arquitetura Limpa · Segurança por Padrão · Pronto para Produção — @joker0722" src="./assets/footer-dark.svg" width="100%" />
+</picture>

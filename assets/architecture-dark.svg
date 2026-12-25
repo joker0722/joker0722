@@ -1,0 +1,104 @@
+<svg width="1200" height="250" viewBox="0 0 1200 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arquitetura End-to-End — Interfaces, Borda e Auth, Core Back-end, Persistência e IA">
+  <defs>
+    <clipPath id="arch-dark-clip">
+      <rect width="1200" height="250" rx="14" />
+    </clipPath>
+    <pattern id="arch-dark-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#1C2536" />
+    </pattern>
+    <linearGradient id="arch-dark-bg" x1="0" y1="0" x2="1200" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="50%" stop-color="#0D121B" />
+      <stop offset="100%" stop-color="#090D14" />
+    </linearGradient>
+    <radialGradient id="arch-dark-core-ambient" cx="53%" cy="52%" r="36%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="arch-dark-flow-1" x1="212" y1="0" x2="264" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="arch-dark-flow-2" x1="476" y1="0" x2="528" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#arch-dark-clip)">
+    <!-- Canvas -->
+    <rect width="1200" height="250" fill="url(#arch-dark-bg)" />
+    <rect width="1200" height="250" fill="url(#arch-dark-dots)" />
+    <rect width="1200" height="250" fill="url(#arch-dark-core-ambient)" />
+
+    <!-- Top Metadata Header -->
+    <text x="36" y="31" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">ARQUITETURA END-TO-END // WEB · SEGURANÇA · DADOS · IA</text>
+    <rect x="1010" y="16" width="154" height="24" rx="12" fill="#11161F" stroke="#222C3C" stroke-width="1" />
+    <circle cx="1024" cy="28" r="3" fill="#10B981" />
+    <text x="1034" y="31.5" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6">FLUXO DE PRODUÇÃO</text>
+
+    <!-- Connector Lines & Smooth Bifurcation -->
+    <path d="M 212 130 H 264" stroke="url(#arch-dark-flow-1)" stroke-width="1.75" />
+    <path d="M 235 126 L 241 130 L 235 134" stroke="#10B981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+
+    <path d="M 476 130 H 528" stroke="url(#arch-dark-flow-2)" stroke-width="1.75" />
+    <path d="M 499 126 L 505 130 L 499 134" stroke="#10B981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+
+    <path d="M 744 130 C 782 130, 778 86, 816 86" stroke="#10B981" stroke-width="1.6" stroke-opacity="0.9" fill="none" />
+    <path d="M 744 130 C 782 130, 778 174, 816 174" stroke="#38BDF8" stroke-width="1.6" stroke-opacity="0.9" fill="none" />
+
+    <!-- Junction Nodes -->
+    <circle cx="212" cy="130" r="3.5" fill="#475569" />
+    <circle cx="264" cy="130" r="3.5" fill="#10B981" />
+    <circle cx="476" cy="130" r="3.5" fill="#10B981" />
+    <circle cx="528" cy="130" r="3.5" fill="#10B981" />
+    <circle cx="744" cy="130" r="3.5" fill="#10B981" />
+    <circle cx="816" cy="86" r="3.5" fill="#10B981" />
+    <circle cx="816" cy="174" r="3.5" fill="#38BDF8" />
+
+    <!-- Node 01: INTERFACES -->
+    <g transform="translate(36, 88)">
+      <rect width="176" height="84" rx="10" fill="#11161F" stroke="#222C3C" stroke-width="1.2" />
+      <text x="18" y="32" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">01 · INTERFACES</text>
+      <text x="18" y="57" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Web · PWA · PDV</text>
+    </g>
+
+    <!-- Node 02: BORDA & AUTH -->
+    <g transform="translate(264, 88)">
+      <rect width="212" height="84" rx="10" fill="#11161F" stroke="#222C3C" stroke-width="1.2" />
+      <text x="18" y="32" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">02 · BORDA &amp; AUTH</text>
+      <text x="18" y="57" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">JWT · WebAuthn · 2FA</text>
+    </g>
+
+    <!-- Node 03: CORE BACK-END (Emerald Highlight) -->
+    <g transform="translate(528, 78)">
+      <rect width="216" height="104" rx="12" fill="#101A26" stroke="#10B981" stroke-width="1.6" />
+      <rect x="20" y="0" width="56" height="3" rx="1.5" fill="#10B981" />
+      <text x="20" y="33" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">03 · CORE BACK-END</text>
+      <text x="20" y="60" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">APIs &amp; Domínio</text>
+      <text x="20" y="83" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">Node · TS · Fastify · Zod</text>
+    </g>
+
+    <!-- Node 04: PERSISTÊNCIA & ARQUIVOS -->
+    <g transform="translate(816, 50)">
+      <rect width="348" height="72" rx="10" fill="#11161F" stroke="#222C3C" stroke-width="1.2" />
+      <rect x="0" y="16" width="3.5" height="40" rx="1.75" fill="#10B981" />
+      <text x="20" y="29" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">04 · PERSISTÊNCIA &amp; ARQUIVOS</text>
+      <text x="20" y="53" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">PostgreSQL · Prisma · Blob · AES-256</text>
+    </g>
+
+    <!-- Node 05: IA & TEMPO REAL -->
+    <g transform="translate(816, 138)">
+      <rect width="348" height="72" rx="10" fill="#11161F" stroke="#222C3C" stroke-width="1.2" />
+      <rect x="0" y="16" width="3.5" height="40" rx="1.75" fill="#38BDF8" />
+      <text x="20" y="29" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">05 · IA &amp; TEMPO REAL</text>
+      <text x="20" y="53" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">Gemini AI · WhatsApp · SSE · REST</text>
+    </g>
+
+    <!-- Technical Footer Metadata -->
+    <text x="36" y="232" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" letter-spacing="1.0">VALIDAÇÃO DE CONTRATOS  ·  ISOLAMENTO MULTI-TENANT  ·  OBSERVABILIDADE  ·  ZERO TRUST</text>
+  </g>
+
+  <!-- Outer Border -->
+  <rect x="0.625" y="0.625" width="1198.75" height="248.75" rx="13.375" stroke="#222C3C" stroke-width="1.25" />
+</svg>
