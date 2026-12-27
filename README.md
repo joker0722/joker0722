@@ -37,7 +37,7 @@ Trabalho no dia a dia com **TypeScript, Node.js, Next.js, Fastify, Electron e Po
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/project-food-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/project-food-light.svg" />
-      <img alt="Food SaaS — Gestão Omnichannel para Restaurantes" src="./assets/project-food-dark.svg" width="49%" />
+      <img alt="MesaFlow by WOW Systems — Gestão Omnichannel para Restaurantes" src="./assets/project-food-dark.svg" width="49%" />
     </picture>
   </a>
 </p>
@@ -47,7 +47,7 @@ Trabalho no dia a dia com **TypeScript, Node.js, Next.js, Fastify, Electron e Po
 - **Segurança em Camadas:** PIN de 6 dígitos (`bcrypt` + `HMAC-SHA256`), **WebAuthn / Passkeys** (biometria por dispositivo), JWT `HttpOnly` no Edge Middleware + DB, criptografia `AES-256-GCM`, rate limit progressivo por IP e proteção contra IDOR e *CSV Formula Injection*.
 - **IA, WhatsApp & Storage:** **Google Gemini** (prospecção e copiloto comercial), piloto **Meta WhatsApp Cloud API**, API oficial do IBGE (**27 estados / 5.571 municípios**), comprovantes em **Vercel Blob Privado** validados por *magic bytes* e app instalável (**PWA**).
 
-#### [`food-saas-restaurante`](https://github.com/joker0722/food-saas-restaurante) · Plataforma Omnichannel para Restaurantes *(Licença de estudo e testes locais)*
+#### [`food-saas-restaurante`](https://github.com/joker0722/food-saas-restaurante) · MesaFlow (by WOW Systems) — Plataforma Omnichannel para Restaurantes *(Licença de estudo e testes locais)*
 - **Monorepo Multi-plataforma:** 4 workspaces TypeScript coordenados — `apps/web` (Next.js 15 + React 19), `apps/api` (Fastify 5 + Prisma + PostgreSQL), `apps/desktop` (PDV offline em Electron 35 + Vite) e `packages/shared`.
 - **Operação Ponta a Ponta:** cardápio digital via QR na mesa sem cadastro, pizza meio a meio, cashback, fila de cozinha (**KDS**) em tempo real via **SSE**, entregas com GPS, PDV desktop offline com impressão térmica **ESC/POS**, estoque e **DRE**.
 - **Hardening & Resiliência:** política *default-deny* em `/api/`, JWT com rotação de *refresh token*, **2FA (TOTP)** opcional, isolamento multi-loja server-side, backups diários criptografados em `AES-256-GCM` com verificação de integridade e suíte automatizada em **Vitest**.
