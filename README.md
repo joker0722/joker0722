@@ -8,6 +8,7 @@
   <a href="https://www.linkedin.com/in/pedro-henrique-gomes-da-silva-193b493b7" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=11161F" alt="LinkedIn" /></a>
   <a href="https://github.com/joker0722?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-10B981?style=flat-square&logo=github&logoColor=white&labelColor=11161F" alt="Repositórios no GitHub" /></a>
   <a href="https://wowsystems.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Demo%20Live-WOW%20Systems-E6192E?style=flat-square&logo=vercel&logoColor=white&labelColor=11161F" alt="WOW Systems em Produção" /></a>
+  <a href="https://gomesgrafica.discloud.dev" target="_blank"><img src="https://img.shields.io/badge/Produ%C3%A7%C3%A3o-Gomes%20Gr%C3%A1fica-1D5CFF?style=flat-square&logo=googlechrome&logoColor=white&labelColor=11161F" alt="Gomes Gráfica em Produção" /></a>
   <img src="https://img.shields.io/badge/Status-Aberto%20a%20Oportunidades-10B981?style=flat-square&labelColor=11161F" alt="Aberto a Oportunidades" />
 </p>
 
@@ -40,6 +41,14 @@ Trabalho no dia a dia com **TypeScript, Node.js, Next.js, Fastify, Electron e Po
       <img alt="MesaFlow by WOW Systems — Gestão Omnichannel para Restaurantes" src="./assets/project-food-dark.svg" width="49%" />
     </picture>
   </a>
+  <br />
+  <a href="https://github.com/joker0722/gomes-grafica-catalogo">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-gomes-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-gomes-light.svg" />
+      <img alt="Gomes Gráfica — Catálogo Corporativo B2B, Simulador 360° e PDF Sob Medida" src="./assets/project-gomes-dark.svg" width="49%" />
+    </picture>
+  </a>
 </p>
 
 #### [`wow-systems`](https://github.com/joker0722/wow-systems) · CRM Multi-marca de Prospecção Ativa, WhatsApp & IA · [`wowsystems.vercel.app ↗`](https://wowsystems.vercel.app)
@@ -51,6 +60,11 @@ Trabalho no dia a dia com **TypeScript, Node.js, Next.js, Fastify, Electron e Po
 - **Monorepo Multi-plataforma:** 4 workspaces TypeScript coordenados — `apps/web` (Next.js 15 + React 19), `apps/api` (Fastify 5 + Prisma + PostgreSQL), `apps/desktop` (PDV offline em Electron 35 + Vite) e `packages/shared`.
 - **Operação Ponta a Ponta:** cardápio digital via QR na mesa sem cadastro, pizza meio a meio, cashback, fila de cozinha (**KDS**) em tempo real via **SSE**, entregas com GPS, PDV desktop offline com impressão térmica **ESC/POS**, estoque e **DRE**.
 - **Hardening & Resiliência:** política *default-deny* em `/api/`, JWT com rotação de *refresh token*, **2FA (TOTP)** opcional, isolamento multi-loja server-side, backups diários criptografados em `AES-256-GCM` com verificação de integridade e suíte automatizada em **Vitest**.
+
+#### [`gomes-grafica-catalogo`](https://github.com/joker0722/gomes-grafica-catalogo) · Gomes Gráfica — Catálogo Corporativo B2B & Comunicação Visual · [`gomesgrafica.discloud.dev ↗`](https://gomesgrafica.discloud.dev) *(Licença proprietária Ed25519)*
+- **Vitrine B2B & Simulador 360°:** catálogo unificado (+3.600 produtos entre API XBZ com Cron 4×/dia e linha própria), barra de categorias navegável, tema automático claro/escuro pelo sistema, sacola de orçamento com envio 1-clique no WhatsApp e simulador de estampa local com validação de *magic bytes* e sanitização em `<canvas>`.
+- **Motor PDF em Streaming & Discloud 24/7:** geração de catálogos A4 via `PDFKit` com streaming direto (`doc.pipe(res)`), semáforo global de concorrência, proteção anti-SSRF via DNS, cache HTTP imutável e operação enxuta em container de 512 MB.
+- **Segurança & LGPD:** licenciamento criptográfico obrigatório **Ed25519**, painel administrativo oculto (`/admin` retorna `404`), sessão `HttpOnly` + **2FA (TOTP)**, **CSP estrito (`script-src 'self'`)**, banner de cookies sem *dark patterns* e páginas dedicadas de Privacidade, Cookies e Termos.
 
 ---
 
