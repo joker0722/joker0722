@@ -9,6 +9,7 @@
   <a href="https://github.com/joker0722?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-10B981?style=flat-square&logo=github&logoColor=white&labelColor=11161F" alt="Repositórios no GitHub" /></a>
   <a href="https://wowsystems.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Demo%20Live-WOW%20Systems-E6192E?style=flat-square&logo=vercel&logoColor=white&labelColor=11161F" alt="WOW Systems em Produção" /></a>
   <a href="https://gomesgrafica.discloud.dev" target="_blank"><img src="https://img.shields.io/badge/Produ%C3%A7%C3%A3o-Gomes%20Gr%C3%A1fica-1D5CFF?style=flat-square&logo=googlechrome&logoColor=white&labelColor=11161F" alt="Gomes Gráfica em Produção" /></a>
+  <a href="https://drops-biel.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Produ%C3%A7%C3%A3o-Drops%20Biel-38BDF8?style=flat-square&logo=vercel&logoColor=white&labelColor=11161F" alt="Drops Biel em Produção" /></a>
   <img src="https://img.shields.io/badge/Status-Aberto%20a%20Oportunidades-10B981?style=flat-square&labelColor=11161F" alt="Aberto a Oportunidades" />
 </p>
 
@@ -49,6 +50,13 @@ Trabalho no dia a dia com **TypeScript, Node.js, Next.js, Fastify, Electron e Po
       <img alt="Gomes Gráfica — Catálogo Corporativo B2B, Simulador 360° e PDF Sob Medida" src="./assets/project-gomes-dark.svg" width="49%" />
     </picture>
   </a>
+  <a href="https://github.com/joker0722/drops-biel">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-drops-biel-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-drops-biel-light.svg" />
+      <img alt="Drops Biel — Vitrine Streetwear sob Encomenda e Command Center Financeiro" src="./assets/project-drops-biel-dark.svg" width="49%" />
+    </picture>
+  </a>
 </p>
 
 #### [`wow-systems`](https://github.com/joker0722/wow-systems) · CRM Multi-marca de Prospecção Ativa, WhatsApp & IA · [`wowsystems.vercel.app ↗`](https://wowsystems.vercel.app)
@@ -65,6 +73,11 @@ Trabalho no dia a dia com **TypeScript, Node.js, Next.js, Fastify, Electron e Po
 - **Vitrine B2B & Simulador 360°:** catálogo unificado (+3.600 produtos entre API XBZ com Cron 4×/dia e linha própria), barra de categorias navegável, tema automático claro/escuro pelo sistema, sacola de orçamento com envio 1-clique no WhatsApp e simulador de estampa local com validação de *magic bytes* e sanitização em `<canvas>`.
 - **Motor PDF em Streaming & Discloud 24/7:** geração de catálogos A4 via `PDFKit` com streaming direto (`doc.pipe(res)`), semáforo global de concorrência, proteção anti-SSRF via DNS, cache HTTP imutável e operação enxuta em container de 512 MB.
 - **Segurança & LGPD:** licenciamento criptográfico obrigatório **Ed25519**, painel administrativo oculto (`/admin` retorna `404`), sessão `HttpOnly` + **2FA (TOTP)**, **CSP estrito (`script-src 'self'`)**, banner de cookies sem *dark patterns* e páginas dedicadas de Privacidade, Cookies e Termos.
+
+#### [`drops-biel`](https://github.com/joker0722/drops-biel) · Drops Biel — Vitrine Streetwear & Command Center Financeiro · [`drops-biel.vercel.app ↗`](https://drops-biel.vercel.app)
+- **Vitrine Sob Encomenda & Conversão:** Next.js 15 (App Router), React 19, TypeScript e Tailwind CSS 4 com busca instantânea, filtros por categoria, tabela de tamanhos em centímetros, preços ocultos por padrão no servidor (*server-side*) e conversão direta no WhatsApp com modelo, SKU e tamanho.
+- **Command Center Financeiro (`/vault`):** dashboard executiva com faturamento, lucro bruto, margem, inadimplência, ranking de indicações, controle de parcelas/lucro dividido, cobrança amigável com Pix e gestão do saldo real em **3 Potes** (`Investimentos 20%`, `Caixa Loja 70%`, `Conta Pessoal 10%`).
+- **Acesso Stealth, Segurança & LGPD/CDC:** acesso administrativo oculto multi-dispositivo (atalho no desktop, código na busca, gesto no logo ou rota PWA `/acesso/<slug>` com `404` em `/admin` e `/login`), hash `scrypt`, **2FA (TOTP)** com códigos de recuperação, cookies `HttpOnly`, validação `Zod`, proteção contra *CSV Formula Injection*, banner de cookies e páginas de Privacidade, Cookies e Termos.
 
 ---
 

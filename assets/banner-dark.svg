@@ -99,7 +99,7 @@
 
       <!-- Row 3: PROJETOS -->
       <text x="818" y="196" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.8">PROJETOS</text>
-      <text x="1134" y="196" text-anchor="end" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">03 Públicos</text>
+      <text x="1134" y="196" text-anchor="end" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">04 Públicos</text>
       <line x1="818" y1="213" x2="1134" y2="213" stroke="#1C2536" stroke-width="1" />
 
       <!-- Row 4: STATUS -->
